@@ -1,0 +1,20 @@
+class PracticeOperators
+{
+	public static void main(String arg[])
+	{
+		int a= 23,b=45;
+		
+		system.out.println("Addition of: "+ (a+b));
+		system.out.println("Substraction of: "+ (a-b));
+		system.out.println("Multiplication of: "+ (a*b));
+		system.out.println("Division of: "+ (a/b));
+		system.out.println("Modular Division of: "+ (a%b));
+		system.out.println("Double Equalsto of: "+ (a==b));
+		system.out.println("Not equalsto of: "+ (a!=b));
+		system.out.println("Greater of: "+ (a+b));
+		system.out.println("Lessthan of: "+ (a+b));
+		system.out.println("Greaterthan or equalsto of: "+ (a+b));
+		system.out.println("Lessthan or equalsto of: "+ (a+b));
+		
+	}
+}
